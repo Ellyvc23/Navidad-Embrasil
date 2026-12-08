@@ -3,16 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Natal na Embrasil | Chegada do Noel</title>
+  <title>Natal na Embrasil</title>
   <link rel="stylesheet" href="style.css">
+  <script src="Escritorio.js" defer></script>
   <script src="MoveSystem.js" defer></script>
 </head>
 <body>
-  <main class="cena">
-    <canvas width="800" height="500" role="img" tabindex="0"
-      aria-label="O trenó do Noel, puxado por três renas, desce da direita e pousa no telhado nevado da Embrasil. Clique ou pressione Enter para alternar a tela cheia.">
-      O trenó do Noel pousa no telhado nevado da Embrasil.
-    </canvas>
+  <main class="cena" aria-label="Natal na Embrasil" tabindex="-1">
+    <canvas width="800" height="500" role="img" aria-label="O telhado nevado da Embrasil, com Papai Noel, seu trenó e três renas."></canvas>
+    <section class="menu" aria-labelledby="titulo">
+      <h1 id="titulo">Natal na <span>Embrasil</span></h1>
+      <div class="opcoes">
+        <button type="button" data-mode="manual" autofocus>Jogar</button>
+        <button type="button" data-mode="auto">Modo automático</button>
+      </div>
+      <p>Use as setas ou o direcional para escolher.</p>
+    </section>
+    <button type="button" class="voltar" hidden>Menu</button>
+    <div class="interacao" hidden>
+      <button type="button" class="acao"></button>
+      <small class="atalho">Enter · B</small>
+    </div>
+    <p class="ajuda" hidden>← → Andar · ↑ Pular<br>Direcional ou analógico · B para pular</p>
+    <p class="automatico" hidden>Modo automático</p>
+    <p class="dialogo" role="status" hidden></p>
+    <p class="estado sr-only" role="status"></p>
   </main>
 </body>
 </html>
